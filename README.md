@@ -1,6 +1,17 @@
 # 📊 AdventureWorks Sales Dashboard: Power BI Analysis
 
+![Power BI](https://img.shields.io/badge/Power%20BI-6--Page%20Dashboard-F2C811?logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-Measures%20%26%20Time%20Intelligence-1F4E79)
+![Model](https://img.shields.io/badge/Model-Star%20Schema-7048E8)
+![Dataset](https://img.shields.io/badge/Data-AdventureWorks%20Sample-1E9E8F)
+
 A six-page Power BI dashboard that finds which products, regions and customers grow revenue. 56,046 sales rows, 10 source files, one clear answer: **growth came from new customers and from product lines launched in July 2021, and the USA and Australia earn 61.7% of revenue.**
+
+**Why this project stands out**
+
+- ⭐ Builds a **star-schema model** from **10 CSV files** (2 fact tables, 6 dimensions, a calendar table)
+- ⭐ Uses **time intelligence** (`Revenue LY`, `Revenue Growth %`) with a fair half-year comparison for 2022
+- ⭐ Separates **new product launches** from true growth, and shows that growth came from **new customers**, not higher spending
 
 ## 📌 Project Overview
 
@@ -25,6 +36,27 @@ I loaded and cleaned 10 CSV files in Power Query, built a data model with DAX me
 - **Power BI Desktop** (data model, dashboard, slicers)
 - **Power Query** (loading and cleaning 10 CSV files)
 - **DAX** (measures for revenue, profit, growth, customers and returns)
+
+## 🧰 Tools and Workflow
+
+| Stage | What I did |
+|---|---|
+| 1️⃣ Load and clean | 10 CSV files in Power Query: junk rows removed, encoding fixed, sales files appended |
+| 2️⃣ Model | Star schema with one-to-many relationships and a calendar table |
+| 3️⃣ Measure | 12 DAX measures for revenue, profit, growth, customers and returns |
+| 4️⃣ Visualise | 6 report pages, each with a Year slicer, plus a PDF export |
+| 5️⃣ Validate | KPIs checked against values calculated separately from the CSV files |
+
+## 💼 Skills Demonstrated
+
+| Skill | Where it was used |
+|---|---|
+| Power Query | Appending files, removing junk rows, encoding, data types, replacing `NA` values |
+| Data modelling | Star schema, one-to-many relationships, single-direction filters |
+| DAX | `DIVIDE`, `DISTINCTCOUNT`, time-intelligence measures such as `Revenue LY` and `Revenue Growth %` |
+| Dashboard design | Overview, Sales, Products, Customers, Territory and Returns pages with slicers |
+| Data validation | Dashboard totals reconciled to the raw CSV files |
+| Business storytelling | Insights with numbers, recommendations and limitations |
 
 ## 🖼️ Dashboard Preview
 
@@ -144,16 +176,16 @@ powerbi-adventureworks-sales-dashboard/
 ├── AdventureWorks_Sales_Dashboard.pbix
 ├── AdventureWorks_Dashboard.pdf
 ├── data/
-│   ├── AdventureWorks_Calendar_Lookup.csv
-│   ├── AdventureWorks_Customer_Lookup.csv
-│   ├── AdventureWorks_Product_Categories_Lookup.csv
-│   ├── AdventureWorks_Product_Lookup.csv
-│   ├── AdventureWorks_Product_Subcategories_Lookup.csv
-│   ├── AdventureWorks_Returns_Data.csv
-│   ├── AdventureWorks_Sales_Data_2020.csv
-│   ├── AdventureWorks_Sales_Data_2021.csv
-│   ├── AdventureWorks_Sales_Data_2022.csv
-│   └── AdventureWorks_Territory_Lookup.csv
+│   ├── AdventureWorks Calendar Lookup.csv
+│   ├── AdventureWorks Customer Lookup.csv
+│   ├── AdventureWorks Product Categories Lookup.csv
+│   ├── AdventureWorks Product Lookup.csv
+│   ├── AdventureWorks Product Subcategories Lookup.csv
+│   ├── AdventureWorks Returns Data.csv
+│   ├── AdventureWorks Sales Data 2020.csv
+│   ├── AdventureWorks Sales Data 2021.csv
+│   ├── AdventureWorks Sales Data 2022.csv
+│   └── AdventureWorks Territory Lookup.csv
 └── images/
     ├── overview.png
     ├── products.png
@@ -171,3 +203,5 @@ AdventureWorks sample data (10 CSV files), downloaded from Kaggle. It describes 
 **Imanathul Reyyan**, BSc Applied Data Analytics, University of Colombo
 
 🌐 [Portfolio](https://imanathulreyyan.github.io) | 💼 [LinkedIn](https://www.linkedin.com/in/imanathul-reyyan)
+
+*Project 10 of 19 in my data analytics portfolio (Excel → SQL → Power BI → combined projects).*
